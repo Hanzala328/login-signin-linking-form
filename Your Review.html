@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Review-Form</title>
+    <link rel="stylesheet" href="review.css">
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>
+                Your Review:
+            </legend>
+            <div>How did you hear about us? <select id="hear" name="hear">
+                    <option value="">Select your option</option>
+                    <option value="friends">Friends</option>
+                    <option value="social">Social Media</option>
+                    <option value="ads">Advertisement</option>
+                    <option value="other">Other</option>
+                </select></div>
+            <div>
+                <label for="">Would you visit again?</label>
+            </div>
+            <div>
+                <input type="radio" name="visit" id="Yes" value="Yes"><label for="Yes">Yes</label>
+                <input type="radio" name="visit" id="no" value="no"><label for="No">NO</label>
+                <input type="radio" name="visit" id="Maybe" value="Maybe"><label for="Maybe">Maybe</label>
+            </div>
+            <div>
+                <label for="Comments">Comments:</label>
+            </div>
+            <div>
+                <textarea name="Comments" id="Comments" placeholder="Enter your comments here..."></textarea>
+            </div>
+            <div>
+                <label for="docs">Documents:</label>
+            </div>
+            <div>
+                <input type="file" name="docs" id="docs">
+            </div>
+            <div>
+                <input type="checkbox" name="emailUpdates" id="emailUpdates">
+                <label for="">Sign me up for email updates</label>
+            </div>
+            <a href="./Personal Details.html"><img src="./back.webp" alt=""></a>
+            <a href=""><img src="./submit.webp" alt=""></a>
+        </fieldset>
+    </form>
+</body>
+
+</html>
